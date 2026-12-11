@@ -1,0 +1,1 @@
+"""Receiving desk regression suite."""

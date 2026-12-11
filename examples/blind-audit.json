@@ -1,0 +1,15 @@
+{
+  "revision": "paper-may-8", "start": 5, "end": 8,
+  "packets": [
+    {"key": "depot-one", "rows": [
+      {"uid": "bench-note-a", "station": "north", "revision": "paper-may-8", "day": 5, "weight": 3,
+        "reference": 0, "predicted": 0, "state": "blind"},
+      {"uid": "bench-note-b", "station": "north", "revision": "paper-may-8", "day": 8, "weight": 1,
+        "reference": 1, "predicted": 1, "state": "blind"},
+      {"uid": "bench-note-c", "station": "south", "revision": "paper-may-8", "day": 8, "weight": 2,
+        "reference": 2, "predicted": 2, "state": "blind"},
+      {"uid": "filler", "station": "south", "revision": "paper-may-8", "day": 8, "weight": 0,
+        "reference": null, "predicted": null, "state": "padding"}
+    ]}
+  ]
+}
