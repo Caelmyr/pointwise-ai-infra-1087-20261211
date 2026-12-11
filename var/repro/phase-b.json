@@ -1,0 +1,40 @@
+{
+  "card_fingerprint": "47aeb6c03c62940c9909a01aaae4be0648d8136c99a06542bbc1d54f6e4aa5e5",
+  "db": "var/repro/phase-b.sqlite",
+  "floor": {
+    "known-1": {
+      "grade": 1,
+      "slips": [
+        "old-cashbook-page"
+      ],
+      "state": "released",
+      "units": 2
+    },
+    "late-2": {
+      "grade": 2,
+      "slips": [
+        "supplement-2026-12"
+      ],
+      "state": "released",
+      "units": 3
+    }
+  },
+  "new": {
+    "fee": 90,
+    "fingerprint": "3df4d692879ff955b2028328138103684825b0286b24b1b2d4b233c1a28340f0",
+    "gross": 5175,
+    "payout": 5085
+  },
+  "new_slip": "supplement-2026-12",
+  "old": {
+    "fee": 90,
+    "fingerprint": "6d082d4198f1a3ba2a5d14eb2d49abe9d71379fe13ca3b946a7e84038a8322be",
+    "gross": 6020,
+    "payout": 5930
+  },
+  "old_slip": "old-cashbook-page",
+  "totals": {
+    "fees": 180,
+    "paid": 11015
+  }
+}

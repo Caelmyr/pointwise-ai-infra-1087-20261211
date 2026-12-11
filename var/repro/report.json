@@ -1,0 +1,204 @@
+{
+  "checks": 84,
+  "failures": [],
+  "phase_a_split": {
+    "card_fingerprint": "11d59b96733fa14aa899c27f17ddc0d099dad33e66b9e7dfeae506acc1e3078c",
+    "card_kappa": "3/4",
+    "cells": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "db": "var/repro/phase-a-split.sqlite",
+    "floor": {
+      "a-one": {
+        "grade": 1,
+        "slips": [
+          "wave-1"
+        ],
+        "state": "released",
+        "units": 3
+      },
+      "a-two": {
+        "grade": 2,
+        "slips": [
+          "wave-2"
+        ],
+        "state": "released",
+        "units": 1
+      },
+      "a-zero": {
+        "grade": 0,
+        "slips": [
+          "wave-1"
+        ],
+        "state": "released",
+        "units": 2
+      }
+    },
+    "kappa": "3/4",
+    "receipts": {
+      "wave-1": {
+        "fee": 260,
+        "fingerprint": "603d369220d27f8470574cef0861031ac8c85e2a6a0cb05baee07a7335835b76",
+        "gross": 17700,
+        "payout": 17440,
+        "rolls": [
+          "a-one",
+          "a-zero"
+        ]
+      },
+      "wave-2": {
+        "fee": 260,
+        "fingerprint": "3ac4188d2484c5080b842504fb172a76f53448afe5490739344980cb1d56d1e6",
+        "gross": 1900,
+        "payout": 1640,
+        "rolls": [
+          "a-two"
+        ]
+      }
+    },
+    "shape": "split",
+    "stamp": "4dd25ae7155f0bed58b7d434521c473b52887c3e69a6afdbf1450db5b48c769c",
+    "totals": {
+      "fees": 520,
+      "paid": 19080,
+      "slips": [
+        "wave-1",
+        "wave-2"
+      ]
+    }
+  },
+  "phase_a_whole": {
+    "card_fingerprint": "11d59b96733fa14aa899c27f17ddc0d099dad33e66b9e7dfeae506acc1e3078c",
+    "card_kappa": "3/4",
+    "cells": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        4,
+        3
+      ]
+    ],
+    "db": "var/repro/phase-a-whole.sqlite",
+    "floor": {
+      "a-one": {
+        "grade": 1,
+        "slips": [
+          "wave-1"
+        ],
+        "state": "released",
+        "units": 3
+      },
+      "a-two": {
+        "grade": 2,
+        "slips": [
+          "wave-2"
+        ],
+        "state": "released",
+        "units": 1
+      },
+      "a-zero": {
+        "grade": 0,
+        "slips": [
+          "wave-1"
+        ],
+        "state": "released",
+        "units": 2
+      }
+    },
+    "kappa": "3/4",
+    "receipts": {
+      "wave-1": {
+        "fee": 260,
+        "fingerprint": "603d369220d27f8470574cef0861031ac8c85e2a6a0cb05baee07a7335835b76",
+        "gross": 17700,
+        "payout": 17440,
+        "rolls": [
+          "a-one",
+          "a-zero"
+        ]
+      },
+      "wave-2": {
+        "fee": 260,
+        "fingerprint": "3ac4188d2484c5080b842504fb172a76f53448afe5490739344980cb1d56d1e6",
+        "gross": 1900,
+        "payout": 1640,
+        "rolls": [
+          "a-two"
+        ]
+      }
+    },
+    "shape": "whole",
+    "stamp": "4dd25ae7155f0bed58b7d434521c473b52887c3e69a6afdbf1450db5b48c769c",
+    "totals": {
+      "fees": 520,
+      "paid": 19080,
+      "slips": [
+        "wave-1",
+        "wave-2"
+      ]
+    }
+  },
+  "phase_b": {
+    "card_fingerprint": "47aeb6c03c62940c9909a01aaae4be0648d8136c99a06542bbc1d54f6e4aa5e5",
+    "db": "var/repro/phase-b.sqlite",
+    "floor": {
+      "known-1": {
+        "grade": 1,
+        "slips": [
+          "old-cashbook-page"
+        ],
+        "state": "released",
+        "units": 2
+      },
+      "late-2": {
+        "grade": 2,
+        "slips": [
+          "supplement-2026-12"
+        ],
+        "state": "released",
+        "units": 3
+      }
+    },
+    "new": {
+      "fee": 90,
+      "fingerprint": "3df4d692879ff955b2028328138103684825b0286b24b1b2d4b233c1a28340f0",
+      "gross": 5175,
+      "payout": 5085
+    },
+    "new_slip": "supplement-2026-12",
+    "old": {
+      "fee": 90,
+      "fingerprint": "6d082d4198f1a3ba2a5d14eb2d49abe9d71379fe13ca3b946a7e84038a8322be",
+      "gross": 6020,
+      "payout": 5930
+    },
+    "old_slip": "old-cashbook-page",
+    "totals": {
+      "fees": 180,
+      "paid": 11015
+    }
+  }
+}
